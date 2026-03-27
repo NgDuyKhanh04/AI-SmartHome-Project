@@ -1,0 +1,9 @@
+[
+  "temperature",
+  "humidity",
+  "lux_prev",
+  "sin_h",
+  "cos_h",
+  "prev_fan_group",
+  "prev_light_group"
+]

@@ -1,0 +1,34 @@
+{
+  "fan_delta_scale": 99.0,
+  "light_threshold": 0.5,
+  "max_step_fan": 15.0,
+  
+  "temp_hot": 30.0,
+  "temp_warm": 28.0,
+  "temp_cool": 25.0,
+  
+  "min_fan_warm": 35.0,
+  "min_fan_hot": 60.0,
+  "max_fan_cool": 25.0,
+  
+  "lux_dark": 40.0,
+  "lux_bright": 150.0,
+  
+  "decision_interval_sec": 5,
+  
+  "comment": "AI Auto Mode Configuration",
+  "description": {
+    "fan_delta_scale": "Scaling factor for fan delta predictions (0-99)",
+    "light_threshold": "Probability threshold for turning lights ON (0.0-1.0)",
+    "max_step_fan": "Maximum fan speed change per decision (prevents jerky changes)",
+    "temp_hot": "Temperature threshold for hot conditions (°C)",
+    "temp_warm": "Temperature threshold for warm conditions (°C)",
+    "temp_cool": "Temperature threshold for cool conditions (°C)",
+    "min_fan_warm": "Minimum fan speed when temp >= warm",
+    "min_fan_hot": "Minimum fan speed when temp >= hot",
+    "max_fan_cool": "Maximum fan speed when temp <= cool",
+    "lux_dark": "Light intensity threshold for dark (force lights ON)",
+    "lux_bright": "Light intensity threshold for bright (force lights OFF)",
+    "decision_interval_sec": "How often AI makes decisions (seconds)"
+  }
+}

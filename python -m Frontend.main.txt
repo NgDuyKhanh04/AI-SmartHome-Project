@@ -1,0 +1,6 @@
+python -m Frontend.main
+python -m Backend.mqtt_bridge
+python -m Backend.mqtt_topic_tester
+python -m Backend.mqtt_debug_monitor
+python -m Backend.simple_mqtt_test
+
